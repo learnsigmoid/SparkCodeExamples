@@ -1,0 +1,7 @@
+ample Input: sales.csv
+order_id,order_date,product,category,price,quantity
+1,2025-01-01,Laptop,Electronics,75000,1
+2,2025-01-01,Mouse,Electronics,500,2
+3,2025-01-02,Keyboard,Electronics,1500,1
+4,2025-01-02,Chair,Furniture,3000,2
+5,2025-01-02,Laptop,Electronics,75000,1
